@@ -6,7 +6,7 @@ A modern, mobile-first, multi-page static website for **Sakthi Dental Clinic**, 
 
 ## Live Demo
 
-
+https://sakthi-dental-clinic-lovat.vercel.app
 
 ---
 
@@ -97,22 +97,14 @@ Then open `http://localhost:8080` in your browser.
 
 ---
 
-## Deployment
+## Deployment to Vercel
 
-### Netlify (recommended)
-1. Push the repo to GitHub.
-2. Go to [netlify.com](https://netlify.com) → New site from Git.
-3. Set build command to _(empty)_ and publish directory to `.` (root).
-4. Click **Deploy site**.
-
-### Vercel
-```bash
-npx vercel --prod
-```
-
-### GitHub Pages
-1. Push to `main` branch.
-2. Settings → Pages → Source: `main / (root)` → Save.
+*Push the code to GitHub*: Create a new repository on GitHub and push your project code to it.
+*Connect GitHub to Vercel*: Visit Vercel and sign in using your GitHub account.
+*Import the Repository*: From the Vercel dashboard, select Add New → Project and import the GitHub repository containing your code.
+*Configure the Project*: Verify the framework preset, build settings, and environment variables, if required.
+*Deploy the Application*: Click Deploy and wait for the build process to complete successfully.
+*Access the Live Website*: Once deployment is complete, Vercel will provide a public URL where you can access your application.
 
 ---
 
