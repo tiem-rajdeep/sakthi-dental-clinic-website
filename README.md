@@ -76,34 +76,18 @@ sakthi-dental-clinic/
 
 ---
 
-## How to Run Locally
-
-No build tools required — it's a plain static site.
-
-```bash
-# Clone the repo
-git clone https://github.com/<your-username>/sakthi-dental-clinic.git
-cd sakthi-dental-clinic
-
-# Open in browser (any method works)
-# Option 1 – VS Code Live Server extension: click "Go Live"
-# Option 2 – Python
-python -m http.server 8080
-# Option 3 – Node
-npx serve .
-```
-
-Then open `http://localhost:8080` in your browser.
-
----
-
 ## Deployment to Vercel
 
 *Push the code to GitHub*: Create a new repository on GitHub and push your project code to it.
+
 *Connect GitHub to Vercel*: Visit Vercel and sign in using your GitHub account.
+
 *Import the Repository*: From the Vercel dashboard, select Add New → Project and import the GitHub repository containing your code.
+
 *Configure the Project*: Verify the framework preset, build settings, and environment variables, if required.
+
 *Deploy the Application*: Click Deploy and wait for the build process to complete successfully.
+
 *Access the Live Website*: Once deployment is complete, Vercel will provide a public URL where you can access your application.
 
 ---
