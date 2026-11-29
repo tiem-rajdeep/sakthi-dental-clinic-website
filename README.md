@@ -1,16 +1,16 @@
-# 🦷 Sakthi Dental Clinic – Website
+# Sakthi Dental Clinic – Website
 
 A modern, mobile-first, multi-page static website for **Sakthi Dental Clinic**, Hosur, Tamil Nadu — built as part of the ShadowFox Full Stack Web Development Internship (Intermediate Level).
 
 ---
 
-## 🌐 Live Demo
+## Live Demo
 
 
 
 ---
 
-## ✨ Features
+## Features
 
 | Feature | Detail |
 |---|---|
@@ -30,7 +30,7 @@ A modern, mobile-first, multi-page static website for **Sakthi Dental Clinic**, 
 
 ---
 
-## 🗂️ Project Structure
+## Project Structure
 
 ```
 sakthi-dental-clinic/
@@ -60,7 +60,7 @@ sakthi-dental-clinic/
 
 ---
 
-## 🎨 Design System
+## Design System
 
 | Token | Value |
 |---|---|
@@ -76,7 +76,7 @@ sakthi-dental-clinic/
 
 ---
 
-## 🚀 How to Run Locally
+## How to Run Locally
 
 No build tools required — it's a plain static site.
 
@@ -97,7 +97,7 @@ Then open `http://localhost:8080` in your browser.
 
 ---
 
-## 📦 Deployment
+## Deployment
 
 ### Netlify (recommended)
 1. Push the repo to GitHub.
@@ -116,7 +116,7 @@ npx vercel --prod
 
 ---
 
-## 📋 Content Notes (flagged to coordinator)
+## Content Notes (flagged to coordinator)
 
 | Issue | Decision taken |
 |---|---|
@@ -129,7 +129,7 @@ npx vercel --prod
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **HTML5** – Semantic markup (`header`, `nav`, `main`, `section`, `footer`, `article`)
 - **CSS3** – Custom properties, Flexbox, CSS Grid, mobile-first media queries
@@ -138,7 +138,7 @@ npx vercel --prod
 
 ---
 
-## ♿ Accessibility
+## Accessibility
 
 - Skip-to-content link
 - All interactive elements keyboard-operable
@@ -150,7 +150,7 @@ npx vercel --prod
 
 ---
 
-## 🔮 Future Improvements
+## Future Improvements
 
 1. **Real appointment booking** – Integrate Calendly, Zoho Bookings or a custom backend.
 2. **Form backend** – Replace simulated submit with Formspree, EmailJS or Node/Express endpoint.
@@ -161,11 +161,10 @@ npx vercel --prod
 
 ---
 
-## 👩‍💻 Author
+## Author
 
-Built by [Your Name] as part of the **ShadowFox Full Stack Web Development Internship – Intermediate Level**.
+Built by *Rajdeep Saha* as part of the **ShadowFox Full Stack Web Development Internship – Intermediate Level**.
 
 ---
 
-*"You are always in safe hands." — Sakthi Dental Clinic*
 
